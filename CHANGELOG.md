@@ -4,6 +4,10 @@ Changes to Stockfish.Uci are recorded here. Versions follow [Semantic Versioning
 
 ## [Unreleased]
 
+### Added
+
+- Contributor Covenant Code of Conduct (v2.0), adapted to Stockfish.Uci, including community standards, reporting procedures, and enforcement guidelines.
+
 ## [0.1.1]
 
 ### Added
